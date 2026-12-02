@@ -309,3 +309,9 @@ completo está em [`database/schema.sql`](database/schema.sql).
 | POST | `/api/orcamentos` | funcionário | emite um orçamento (confere o estoque antes) |
 | POST | `/api/orcamentos/:id/renovar`, `/converter` e `/cancelar` | funcionário | renova, transforma em venda ou cancela |
 | GET | `/api/eventos` | qualquer um | canal de atualização em tempo real (SSE) |
+
+## Relatório Experiência do Usuário (UX)
+Segue o arquivo PDF do Relatório, com testes realizados individualmente por diferentes perfis de usuários da aplicação. 
+
+[Relatório UX.pdf](https://github.com/user-attachments/files/35725696/Relatorio.UX.pdf)
+
